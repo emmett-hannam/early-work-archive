@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Compiled / build artifacts
+*.class
+*.o
+a.out
+bin/
+out/
+build/
+
+# IDE
+.idea/
+.metadata/
+.recommenders/
+*.iml
